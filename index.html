@@ -71,6 +71,16 @@
     .btn.secondary:hover {
       background-color: #e5e7eb;
     }
+    .long-image {
+      margin-top: 25px;
+      width: 100%;
+    }
+
+    .long-image img {
+      width: 100%;     /* 카드 가로 폭(480px)에 딱 맞춤 */
+      height: auto;    /* 3343px 비율 그대로 유지 (찌그러짐 방지) */
+      display: block;  /* 이미지 아래 미세한 공백 제거 */
+    }
     footer {
       margin-top: 30px;
       font-size: 12px;
@@ -94,6 +104,10 @@
     <div class="links">
       <a href="https://888-banner.com/?ref=3689" target="_blank" class="btn">가입 바로가기(코드자동)</a>
       <a href="https://x.com/dldpffldi" target="_blank" class="btn secondary">888 X/트위터</a>
+          <div class="long-image">
+      <img src="올린파일이름.jpg" alt="상세 안내 이미지">
+    </div>
+
     </div>
 
     <footer>

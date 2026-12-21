@@ -1,8 +1,14 @@
+User-agent: *
+Content-Signal: search=yes, ai-input=no, ai-train=no
+
 User-agent: Googlebot
 Allow: /
 
-User-agent: Yeti
-Allow: /
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
 
 User-agent: GPTBot
 Disallow: /
@@ -11,9 +17,6 @@ User-agent: ChatGPT-User
 Disallow: /
 
 User-agent: OAI-SearchBot
-Disallow: /
-
-User-agent: Google-Extended
 Disallow: /
 
 User-agent: ClaudeBot
@@ -41,29 +44,4 @@ User-agent: Bytespider
 Disallow: /
 
 User-agent: *
-Allow: /
-
-User-agent: Googlebot-Image
 Disallow: /
-
-User-agent: GPTBot
-Disallow: /*.jpg$
-Disallow: /*.jpeg$
-Disallow: /*.png$
-Disallow: /*.gif$
-Disallow: /*.webp$
-
-User-agent: Google-Extended
-Disallow: /*.jpg$
-Disallow: /*.jpeg$
-Disallow: /*.png$
-Disallow: /*.gif$
-Disallow: /*.webp$
-
-User-agent: ClaudeBot
-Disallow: /*.jpg$
-Disallow: /*.jpeg$
-Disallow: /*.png$
-Disallow: /*.gif$
-Disallow: /*.webp$
-

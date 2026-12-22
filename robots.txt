@@ -1,7 +1,7 @@
-User-agent: *
-Content-Signal: search=yes, ai-input=no, ai-train=no
-
 User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: Googlebot-Image
@@ -43,5 +43,12 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
+User-agent: PetalBot
+Disallow: /
+
+User-agent: AspiegelBot
+Disallow: /
+
 User-agent: *
+Content-Signal: search=yes, ai-input=no, ai-train=no
 Disallow: /

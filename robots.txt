@@ -66,6 +66,7 @@ Disallow: /
 
 User-agent: *
 Content-Signal: search=yes, ai-input=no, ai-train=no
-Disallow: /
+Allow: /
+Disallow: /photo1.jpg
 
 Sitemap: https://blancherobbins.github.io/sitemap.xml
